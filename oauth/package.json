@@ -1,0 +1,27 @@
+{
+  "name": "oauth-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:app1": "pnpm --filter @oauth/app1 dev",
+    "dev:app2": "pnpm --filter @oauth/app2 dev",
+    "dev": "pnpm --parallel --filter './apps/*' dev",
+    "build": "pnpm -r --filter './apps/*' build",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:reset": "docker compose down -v && docker compose up -d",
+    "db:push:app1": "pnpm --filter @oauth/app1 db:push",
+    "db:push:app2": "pnpm --filter @oauth/app2 db:push",
+    "db:push": "pnpm -r db:push",
+    "test": "pnpm -r run test",
+    "test:app1": "pnpm --filter @oauth/app1 test",
+    "test:app2": "pnpm --filter @oauth/app2 test"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
