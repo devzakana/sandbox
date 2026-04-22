@@ -1,0 +1,21 @@
+{
+  "name": "pi-cording-agent-minimal-repro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal reproduction of pi.dev (@mariozechner/pi-coding-agent) wired to OpenAI.",
+  "scripts": {
+    "sdk": "tsx src/minimal-sdk.ts",
+    "cli:demo": "bash scripts/cli-demo.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mariozechner/pi-ai": "^0.68.1",
+    "@mariozechner/pi-coding-agent": "^0.68.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
